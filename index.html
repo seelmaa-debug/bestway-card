@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Way - Digital Card</title>
+  <style>
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: #f1f5f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      max-width: 420px;
+      width: 95%;
+      overflow: hidden;
+    }
+    .cover {
+      width: 100%;
+      height: 160px;
+      background: url('best 3.webp') center/cover no-repeat;
+    }
+    .profile {
+      display: flex;
+      justify-content: flex-end; /* يمين بحال LinkedIn */
+      margin-top: -50px;
+      margin-right:290px;
+    }
+    .profile img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .info {
+      padding: 0 20px;
+      text-align: left;
+    }
+    .info h1 {
+      font-size: 22px;
+      margin: 10px 0 4px;
+      color: #0f172a;
+    }
+    .info h2 {
+      font-size: 16px;
+      color: #475569;
+      margin: 0 0 12px;
+      font-weight: 500;
+    }
+    .info p {
+      font-size: 14px;
+      color: #334155;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+    .links a, .rib-btn, .vcard {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 10px 20px;
+      padding: 12px;
+      text-decoration: none;
+      border-radius: 14px;
+      font-weight: 600;
+      transition: all 0.3s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .links a:hover, .rib-btn:hover, .vcard:hover {
+      transform: scale(1.03);
+    }
+    .links a img {
+      width: 20px;
+      height: 20px;
+    }
+    .links a {
+      background: #e0f2fe;
+      color: #0369a1;
+    }
+    .links a:hover {
+      background: #bae6fd;
+    }
+    .vcard {
+      background: #d9f99d;
+      color: #3f6212;
+      text-align: center;
+      justify-content: center;
+    }
+    .vcard:hover {
+      background: #bef264;
+    }
+    .rib-btn {
+      background: #fef3c7;
+      color: #92400e;
+      cursor: pointer;
+      justify-content: center;
+    }
+    .rib-btn:hover {
+      background: #fde68a;
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="card">
+    <div class="cover"></div>
+    <div class="profile">
+      <img src="bestway.png" alt="Profile Photo" />
+    </div>
+    <div class="info">
+      <h1>ABDALLAH AMAZZAL</h1>
+      <h2>Co-Gérant</h2>
+      <p>
+        Fourniture de pièces automobiles de qualité supérieure, solutions sur mesure 
+        pour vos besoins en mécanique. Votre satisfaction est notre priorité.
+      </p>
+    </div>
+    <div class="links">
+      <a href="tel:+212662765892"><img src="https://cdn-icons-png.flaticon.com/512/94/94915.png" alt="Mobile"> +212 662 765 892</a>
+      <a href="tel:+212808575042"><img src="https://p7.hiclipart.com/preview/557/392/970/telephone-call-mobile-phones-computer-icons-clip-art-telephone-fixe.jpg" alt="Fix"> +212 808 575 042</a>
+      <a href="mailto:bestwayautoparts@gmail.com"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email"> Email</a>
+      <a href="https://wa.me/212662765892" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp"> WhatsApp</a>
+      <a href="https://www.facebook.com/share/14HtMtWHZCr/?mibextid=wwXIfr" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" alt="Facebook"> Facebook</a>
+      <a href="https://www.google.com/maps/place/BestWay+Auto+Parts/@33.9823118,-6.8133681,17z/data=!3m1!4b1!4m6!3m5!1s0xda76b7561440d97:0x33a1ede767733029!8m2!3d33.9823118!4d-6.8107932!16s%2Fg%2F11j30m_r9s!5m1!1e2?entry=ttu&g_ep=EgoyMDI1MDkxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/googlemaps.svg" alt="Maps"> Localisation</a>
+    </div>
+    <button class="rib-btn" onclick="copyRIB()">📋 Copier RIB</button>
+    <a class="vcard" href="contact.vcf" download>📥 Sauvegarder Contact</a>
+  </div>
+
+  <script>
+    function copyRIB() {
+      const rib = "011810000020210000520512";
+      navigator.clipboard.writeText(rib).then(() => {
+        alert("✅ RIB copié: " + rib);
+      });
+    }
+  </script>
+</body>
+</html>
